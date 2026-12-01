@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReplyForge</string>
+    <string name="listener_service_label">ReplyForge Asisten Chat</string>
+    <string name="channel_whatsapp_business">WhatsApp Business</string>
+    <string name="channel_shopee_seller">Shopee Seller</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_stock">Stok</string>
+    <string name="nav_orders">Transaksi</string>
+    <string name="nav_store">Toko</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_help">Buka Panduan dan Status Koneksi</string>
+    <string name="cd_send">Kirim</string>
+</resources>

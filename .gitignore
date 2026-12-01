@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local config (contains machine-specific SDK path)
+local.properties
+
+# Signing material — never commit
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Build outputs (APKs are distributed via GitHub Releases)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Secrets / env
+.env
+.env.*
+*.pem
+secrets.properties
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

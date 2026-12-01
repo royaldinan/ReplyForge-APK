@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/ll_msg_buyer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginEnd="56dp"
+        android:background="@drawable/bg_chat_buyer_wa"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:id="@+id/tv_msg_buyer_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lato_regular"
+            android:lineSpacingMultiplier="1.35"
+            android:text="Pesan pembeli"
+            android:textColor="@color/ink_primary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tv_msg_buyer_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/lato_medium"
+            android:fontFeatureSettings="tnum"
+            android:text="13.08"
+            android:textColor="@color/ink_muted"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_msg_mine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginStart="56dp"
+        android:background="@drawable/bg_chat_ai"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:id="@+id/tv_msg_mine_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lato_regular"
+            android:lineSpacingMultiplier="1.35"
+            android:text="Balasan asisten"
+            android:textColor="@color/ink_primary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tv_msg_mine_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/lato_semibold"
+            android:fontFeatureSettings="tnum"
+            android:text="13.08 · Auto-Reply"
+            android:textColor="@color/brand_burnt"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+</LinearLayout>

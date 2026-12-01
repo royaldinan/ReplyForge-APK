@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_canvas">#FFFDF8</color>
+    <color name="bg_section_band">#F6F0E4</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#FAF5EA</color>
+    <color name="border_hairline">#EDE3D2</color>
+
+    <color name="brand_cream">#FEFFD2</color>
+    <color name="brand_butter">#FFEEA9</color>
+    <color name="brand_apricot">#FFBF78</color>
+    <color name="brand_tangerine">#FF7D29</color>
+    <color name="brand_burnt">#C84E06</color>
+    <color name="brand_border_warm">#F2D6A2</color>
+
+    <color name="ink_primary">#1C120B</color>
+    <color name="ink_secondary">#5E5248</color>
+    <color name="ink_muted">#8C7E73</color>
+
+    <color name="status_connected">#117A4B</color>
+    <color name="status_connected_bg">#ECFDF3</color>
+    <color name="status_connected_border">#A7F3D0</color>
+
+    <color name="status_waiting">#B45309</color>
+    <color name="status_waiting_bg">#FFF7ED</color>
+    <color name="status_waiting_border">#FED7AA</color>
+
+    <color name="status_error">#C81E1E</color>
+    <color name="status_error_bg">#FEF2F2</color>
+    <color name="status_error_border">#FECACA</color>
+
+    <color name="status_neutral">#6B5F55</color>
+    <color name="status_neutral_bg">#F4EFE6</color>
+
+    <color name="channel_wa">#117A4B</color>
+    <color name="channel_wa_soft">#ECFDF3</color>
+    <color name="channel_wa_border">#A7F3D0</color>
+    <color name="channel_wa_wash">#FAFDFB</color>
+
+    <color name="channel_shopee">#C2410C</color>
+    <color name="channel_shopee_soft">#FFF1E6</color>
+    <color name="channel_shopee_border">#FED7AA</color>
+    <color name="channel_shopee_wash">#FFFCF7</color>
+</resources>

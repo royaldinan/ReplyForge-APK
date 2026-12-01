@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_sheet"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tv_tutorial_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/lato_heavy"
+        android:text="Panduan Penggunaan ReplyForge"
+        android:textColor="@color/ink_primary"
+        android:textSize="19sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="4 hal penting agar asisten toko berjalan optimal"
+        android:textColor="@color/ink_secondary"
+        android:textSize="12sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_split"
+                android:orientation="vertical"
+                android:padding="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_wa"
+                    android:fontFamily="@font/lato_bold"
+                    android:paddingHorizontal="9dp"
+                    android:paddingVertical="3dp"
+                    android:text="1. WhatsApp Business · Autopilot"
+                    android:textColor="@color/channel_wa"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.35"
+                    android:text="Dideteksi otomatis dari aplikasi WhatsApp Business tanpa perlu memasukkan nomor HP. Chat pembeli dibalas otomatis, pesanan tercatat di tab Transaksi, dan stok terpotong otomatis. WhatsApp biasa diblokir 100%."
+                    android:textColor="@color/ink_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_cream"
+                android:orientation="vertical"
+                android:padding="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_shopee"
+                    android:fontFamily="@font/lato_bold"
+                    android:paddingHorizontal="9dp"
+                    android:paddingVertical="3dp"
+                    android:text="2. Shopee Seller · Wajib Login &amp; Notifikasi Aktif"
+                    android:textColor="@color/channel_shopee"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.35"
+                    android:text="Pastikan akun toko sudah login di Shopee atau Shopee Seller pada HP ini dan notifikasi chat dinyalakan. AI menyiapkan draf balasan tanpa nomor rekening pribadi. Buka chat lalu ketuk 'Buka &amp; Balas di Shopee', dan klik 'Potong Stok' setelah pembeli checkout."
+                    android:textColor="@color/ink_primary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_split"
+                android:orientation="vertical"
+                android:padding="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_butter"
+                    android:fontFamily="@font/lato_bold"
+                    android:paddingHorizontal="9dp"
+                    android:paddingVertical="3dp"
+                    android:text="3. Perintah Cepat Gudang (Tab Stok)"
+                    android:textColor="@color/ink_primary"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.35"
+                    android:text="Ketik cepat seperti 'tambah 10 PRD-001', 'kurang 2 nama produk', atau 'tambah produk Kopi Susu harga 18000 hpp 9000 stok 20 satuan botol' untuk update stok tanpa buka formulir."
+                    android:textColor="@color/ink_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_split"
+                android:orientation="vertical"
+                android:padding="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_butter"
+                    android:fontFamily="@font/lato_bold"
+                    android:paddingHorizontal="9dp"
+                    android:paddingVertical="3dp"
+                    android:text="4. Impor Katalog Excel &amp; CSV"
+                    android:textColor="@color/ink_primary"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.35"
+                    android:text="Ketuk 'Unduh Template' di tab Stok untuk menyimpan contoh file Excel ke folder Download, isi daftar barang Anda, lalu impor sekali klik (mendukung .xlsx maupun .csv koma/titik koma)."
+                    android:textColor="@color/ink_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_tutorial_action"
+        style="@style/Widget.ReplyForge.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:text="Saya Mengerti"
+        android:textSize="14sp" />
+
+</LinearLayout>

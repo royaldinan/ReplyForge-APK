@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.ReplyForge" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_canvas</item>
+        <item name="android:statusBarColor">@color/bg_canvas</item>
+        <item name="android:navigationBarColor">@color/surface_card</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/font_sans</item>
+        <item name="fontFamily">@font/font_sans</item>
+
+        <item name="colorPrimary">@color/brand_tangerine</item>
+        <item name="colorOnPrimary">@color/ink_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_butter</item>
+        <item name="colorOnPrimaryContainer">@color/ink_primary</item>
+        <item name="colorSecondary">@color/brand_burnt</item>
+        <item name="colorSecondaryContainer">@color/brand_butter</item>
+        <item name="colorOnSecondaryContainer">@color/ink_primary</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/ink_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_subtle</item>
+        <item name="colorOnSurfaceVariant">@color/ink_secondary</item>
+        <item name="colorOutline">@color/border_hairline</item>
+    </style>
+
+    <style name="Theme.ReplyForge" parent="Base.Theme.ReplyForge" />
+
+    <style name="Widget.ReplyForge.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/brand_tangerine</item>
+        <item name="android:textColor">@color/ink_primary</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">0dp</item>
+        <item name="rippleColor">@color/brand_apricot</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Button.Dark" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/ink_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/surface_card</item>
+        <item name="android:textColor">@color/ink_primary</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="strokeColor">@color/border_hairline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/brand_butter</item>
+        <item name="android:textColor">@color/ink_primary</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Button.Success" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/status_connected</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Button.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/brand_burnt</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.ReplyForge.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/lato_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="chipStrokeColor">@color/chip_stroke_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">999dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <style name="Widget.ReplyForge.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/brand_butter</item>
+        <item name="android:width">60dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+
+</resources>
